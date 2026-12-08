@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — FastSend: Local Share Files</title>
+  <link rel="icon" type="image/png" href="./assets/icon.png" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a class="brand" href="./"><img src="./assets/icon.png" alt="FastSend" /><span>FastSend</span></a>
+      <div class="nav-actions">
+        <button id="theme-toggle" class="btn btn-outline theme-btn" type="button">Dark Mode</button>
+        <a class="btn btn-primary" href="./">Back to Home</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <article class="legal-wrap">
+      <h1>Privacy Policy</h1>
+      <p><strong>Effective Date:</strong> December 8, 2026 &nbsp;|&nbsp; <strong>App:</strong> FastSend: Local File Share (<code>com.fastsend.localfileshare</code>)</p>
+
+      <h2>1. Introduction &amp; Developer Information</h2>
+      <p>FastSend ("the App") is an offline-first peer-to-peer local file-sharing application developed by RubelTech Studio. For privacy inquiries, contact: <code>[PLACEHOLDER: support@yourdomain.com]</code>.</p>
+
+      <h2>2. Information Collected &amp; Locally Processed Data</h2>
+      <ul>
+        <li><strong>No User Accounts:</strong> FastSend does not require registration, login credentials, or cloud profiles.</li>
+        <li><strong>Local Files &amp; Media:</strong> Files, folders, photos, videos, APKs, text, and links you select are streamed directly over your local Wi-Fi/LAN to your chosen peer device. Developer servers never receive or store your files.</li>
+        <li><strong>Device Identity &amp; Database:</strong> An ECDSA P-256 keypair (stored in Android Keystore / Windows DPAPI), random local UUID, device name, trusted device fingerprints, and transfer history metadata are stored locally on your device.</li>
+        <li><strong>Camera:</strong> Used solely when you scan a QR code for device pairing; no images or video are recorded or uploaded.</li>
+      </ul>
+
+      <h2>3. Network-Transmitted Information</h2>
+      <p>On your local network, FastSend broadcasts UDP/mDNS discovery packets (device name, platform, port, and public key fingerprint) and transfers files over TLS 1.3 encrypted connections to peers you explicitly select or approve.</p>
+
+      <h2>4. Advertising SDKs (Android App, Online Only)</h2>
+      <p>When your Android device has internet access, FastSend displays Banner and Native ads using Google Mobile Ads SDK (<code>play-services-ads</code>). Google AdMob may collect Advertising ID (AAID), IP address, device info, and ad interaction telemetry in accordance with <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>. The Windows desktop app contains no ads.</p>
+
+      <h2>5. Security, Retention &amp; Deletion</h2>
+      <ul>
+        <li>All peer-to-peer transfers use TLS 1.3 encryption with SHA-256 integrity verification.</li>
+        <li>Single-use QR pairing tokens expire in 5 minutes.</li>
+        <li>You can clear transfer history, revoke trusted devices, or uninstall the app at any time to delete all local data.</li>
+      </ul>
+
+      <h2>6. Children's Privacy &amp; Policy Updates</h2>
+      <p>FastSend is not directed to children under 13. We may update this policy from time to time and post changes on this page.</p>
+    </article>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>© 2026 RubelTech Studio • FastSend</div>
+      <div class="footer-links"><a href="./">Home</a><a href="./terms">Terms of Service</a></div>
+    </div>
+  </footer>
+  <script src="./script.js"></script>
+</body>
+</html>

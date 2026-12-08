@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FastSend — Share Files. No Internet Needed.</title>
+  <meta name="description" content="FastSend is a fast, encrypted peer-to-peer file sharing app for Android and Windows. Share files, folders, photos, videos, APKs, and links over local Wi-Fi with no internet needed." />
+  <link rel="icon" type="image/png" href="./assets/icon.png" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a class="brand" href="./">
+        <img src="./assets/icon.png" alt="FastSend Icon" />
+        <span>FastSend</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#features">Features</a>
+        <a href="#security">Security</a>
+        <a href="#screenshots">Screenshots</a>
+        <a href="#download">Download</a>
+        <a href="./privacy">Privacy</a>
+        <a href="./terms">Terms</a>
+      </nav>
+      <div class="nav-actions">
+        <button id="theme-toggle" class="btn btn-outline theme-btn" type="button">Dark Mode</button>
+        <a class="btn btn-primary" href="#download">Get FastSend</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="reveal">
+          <div class="pill"><span class="pill-dot"></span> FSP/1.0 • TLS 1.3 Encrypted Local Transfer</div>
+          <h1>Share Files Between <span class="gradient-text">Android &amp; Windows.</span> No Internet Needed.</h1>
+          <p>
+            Transfer full-resolution photos, 4K videos, complete folders, APKs, documents, and links directly over your local Wi-Fi, hotspot, or Ethernet LAN—with zero cloud uploads and no account required.
+          </p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.fastsend.localfileshare" target="_blank" rel="noopener">
+              Download on Google Play
+            </a>
+            <a class="btn btn-outline" href="./downloads/FastSend-1.0.0-x64.msi" download>
+              Windows Installer (.msi)
+            </a>
+            <a class="btn btn-accent" href="https://drive.google.com/file/d/1AmCgTvULlfcniiQ1EnYq6JUKpPDP_9KF/view?usp=sharing" target="_blank" rel="noopener">
+              Download Windows Installer (.exe)
+            </a>
+          </div>
+          <div class="meta-row">
+            <span>✓ Android 8.0+ (Java + XML)</span>
+            <span>✓ Windows 10/11 x64 (.NET 10 WPF)</span>
+            <span>✓ SHA-256 Verified</span>
+          </div>
+        </div>
+
+        <div class="transfer-stage reveal">
+          <div class="device-pair">
+            <div class="device-box">
+              <div class="device-emoji">📱</div>
+              <div class="device-label">Android Phone</div>
+              <div class="device-sub">TLS 1.3 • Keystore</div>
+            </div>
+            <div class="beam" aria-hidden="true"></div>
+            <div class="device-box pc">
+              <div class="device-emoji">💻</div>
+              <div class="device-label">Windows PC</div>
+              <div class="device-sub">DPAPI • Kestrel</div>
+            </div>
+          </div>
+          <img class="stage-feature-img" src="./assets/feature-graphic.png" alt="FastSend Android and Windows local file transfer" />
+        </div>
+      </div>
+    </section>
+
+    <section id="features">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2>Built for Speed, Privacy &amp; Everyday Simplicity</h2>
+          <p>Everything you need to move files between nearby devices without cables, cloud limits, or internet access.</p>
+        </div>
+
+        <div class="grid-3">
+          <div class="card reveal">
+            <div class="icon-badge">⚡</div>
+            <h3>100% Offline Wi-Fi &amp; Hotspot</h3>
+            <p>Works on any shared Wi-Fi router, Android mobile hotspot, Windows hotspot, or Ethernet LAN—even without internet.</p>
+          </div>
+          <div class="card reveal">
+            <div class="icon-badge">📁</div>
+            <h3>Files, Folders &amp; APKs</h3>
+            <p>Send multiple files or complete recursive folders while preserving directory structure, with streaming 1 MiB chunk buffers.</p>
+          </div>
+          <div class="card reveal">
+            <div class="icon-badge">⏸️</div>
+            <h3>Genuine Pause &amp; Resume</h3>
+            <p>Chunk-level SQLite tracking lets you pause and resume large transfers from the last verified chunk without restarting from zero.</p>
+          </div>
+          <div class="card reveal">
+            <div class="icon-badge">📷</div>
+            <h3>Single-Use QR Pairing</h3>
+            <p>Pair devices in seconds with short-lived, single-use QR codes and manage trusted devices by cryptographic fingerprint.</p>
+          </div>
+          <div class="card reveal">
+            <div class="icon-badge">🔗</div>
+            <h3>Safe Text &amp; Link Sharing</h3>
+            <p>Send notes and URLs across devices with scheme validation and domain confirmation before opening external links.</p>
+          </div>
+          <div class="card reveal">
+            <div class="icon-badge">🛡️</div>
+            <h3>Always-On Receiver &amp; Tray</h3>
+            <p>Android Foreground Service saves verified files to public Downloads/FastSend, while Windows integrates with the System Tray.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="security">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2>Security by Design</h2>
+          <p>FastSend never compromises your local network privacy. Unknown devices can never silently send files.</p>
+        </div>
+
+        <div class="grid-2">
+          <div class="card reveal">
+            <h3>TLS 1.3 + Hardware-Backed Keys</h3>
+            <p>Every connection uses TLS 1.3 with ECDSA P-256 identities stored in Android Keystore and Windows DPAPI, pinned by SHA-256 public key fingerprint.</p>
+          </div>
+          <div class="card reveal">
+            <h3>SHA-256 Chunk &amp; File Verification</h3>
+            <p>Every 1 MiB chunk and every completed file is verified with SHA-256 before moving into your destination folder, with strict path-traversal protection.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="screenshots">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2>Real App Experience</h2>
+          <p>Clean Material 3 interface on Android paired with a native High-DPI Dark &amp; Light desktop app on Windows.</p>
+        </div>
+        <div class="shots-row reveal">
+          <div class="shot-card"><img src="./assets/screenshots/01_home.png" alt="FastSend Home Screen" /></div>
+          <div class="shot-card"><img src="./assets/screenshots/02_send.png" alt="FastSend Send Files Screen" /></div>
+          <div class="shot-card"><img src="./assets/screenshots/03_nearby.png" alt="FastSend Nearby Devices Screen" /></div>
+          <div class="shot-card"><img src="./assets/screenshots/04_history.png" alt="FastSend Transfer History Screen" /></div>
+          <div class="shot-card"><img src="./assets/screenshots/05_tools.png" alt="FastSend Tools and Text Sharing Screen" /></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="download">
+      <div class="container">
+        <div class="download-box reveal">
+          <h2>Ready to Share Without Internet?</h2>
+          <p>Install FastSend on your Android phone and Windows 10/11 PC to start transferring files at full local Wi-Fi speed.</p>
+          <div class="cta-row">
+            <a class="btn btn-white" href="https://play.google.com/store/apps/details?id=com.fastsend.localfileshare" target="_blank" rel="noopener">
+              Google Play Store (Android)
+            </a>
+            <a class="btn btn-outline" href="./downloads/FastSend-1.0.0-x64.msi" download>
+              Windows x64 Installer (.msi)
+            </a>
+            <a class="btn btn-accent" href="https://drive.google.com/file/d/1AmCgTvULlfcniiQ1EnYq6JUKpPDP_9KF/view?usp=sharing" target="_blank" rel="noopener">
+              Download Windows Installer (.exe)
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>© 2026 RubelTech Studio • FastSend: Local Share Files (FSP/1.0)</div>
+      <div class="footer-links">
+        <a href="./privacy">Privacy Policy</a>
+        <a href="./terms">Terms of Service</a>
+        <a href="#download">Download</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+</html>
